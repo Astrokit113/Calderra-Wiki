@@ -1,6 +1,9 @@
 ---
 title: "Cabinet of Public Development"
+description: "Maintains Ironmark's city infrastructure and enforces architectural and structural laws for factories and buildings."
+socialDescription: "Maintains Ironmark's city infrastructure and enforces architectural and structural laws for factories and buildings."
 tags:
+  - calderra
   - ironmark
   - governance
   - cabinets

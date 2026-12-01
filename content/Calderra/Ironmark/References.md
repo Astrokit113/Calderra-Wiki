@@ -1,6 +1,9 @@
 ---
 title: "List of References"
+description: "Historical, political, climatic, and philosophical references behind the worldbuilding of The Commonwealth of Ironmark."
+socialDescription: "Historical, political, climatic, and philosophical references behind the worldbuilding of The Commonwealth of Ironmark."
 tags:
+  - calderra
   - ironmark
   - references
 draft: false

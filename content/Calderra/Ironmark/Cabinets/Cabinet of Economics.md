@@ -1,6 +1,9 @@
 ---
 title: "Cabinet of Economics"
+description: "Oversees Ironmark's import and export laws, citizen taxation, and overall financial stability."
+socialDescription: "Oversees Ironmark's import and export laws, citizen taxation, and overall financial stability."
 tags:
+  - calderra
   - ironmark
   - governance
   - cabinets

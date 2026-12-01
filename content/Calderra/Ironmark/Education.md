@@ -1,12 +1,15 @@
 ---
 title: "Education"
+description: "Ironmark's science-driven curriculum, the prestigious Tailgate Academy, auxiliary academies, and the Annual Science Festival."
+socialDescription: "Ironmark's science-driven curriculum, the prestigious Tailgate Academy, auxiliary academies, and the Annual Science Festival."
 tags:
+  - calderra
   - ironmark
   - education
 draft: false
 ---
 
-The quality of education in [[index|The Commonwealth of Ironmark]] vary from one state member to the other, with each state member having separate education systems than the other. Despite this, they all follow under one curriculum that emphasizes science and technology, this includes smaller scale science fairs being held every end-of-term on every state member, with committees from the [[Cabinet of Education]] and [[Cabinet of Technological Development]] monitoring it.
+The quality of education in [[Calderra/Ironmark/index|The Commonwealth of Ironmark]] vary from one state member to the other, with each state member having separate education systems than the other. Despite this, they all follow under one curriculum that emphasizes science and technology, this includes smaller scale science fairs being held every end-of-term on every state member, with committees from the [[Calderra/Ironmark/Cabinets/Cabinet of Education|Cabinet of Education]] and [[Calderra/Ironmark/Cabinets/Cabinet of Technological Development|Cabinet of Technological Development]] monitoring it.
 
 ## Higher Education
 

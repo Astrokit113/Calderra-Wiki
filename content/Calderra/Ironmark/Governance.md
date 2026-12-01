@@ -1,6 +1,9 @@
 ---
 title: "Governance"
+description: "The Ivory Crown, Ironmark's directorial republic, its Prime Minister and eight Cabinets, and the autonomous Member States of the Commonwealth."
+socialDescription: "The Ivory Crown, Ironmark's directorial republic, its Prime Minister and eight Cabinets, and the autonomous Member States of the Commonwealth."
 tags:
+  - calderra
   - ironmark
   - governance
   - politics
@@ -15,7 +18,7 @@ Stated specifically under the treaty signed by each state representative present
 
 Beneath the Ivory sits a council of representatives called \_\_\_ that operates as the intergovernmental body of the Commonwealth, facilitating consultations and cooperations among each member state. They organize meetings and discussions to assist in policies that would further their unified goal, and to facilitate communications between member states as mediators whenever necessary as to not impede the progress of the Commonwealth’s mission.
 
-When the current Ivory steps down, they pass their crown onto their successor. Successors of the Ivory Crown are not hereditary, nor are they randomly elected. The process to becoming the [[index|Commonwealth of Ironmark]]’s Ivory requires a great deal of service to the Commonwealth, be it in the form of a great technological breakthrough or harboring strong diplomatic ties with the other member states. Multiple candidates are usually selected at once, and an elimination process will begin. Once a group of potential successors are elected, they will to undergo trials and lessons to make sure they would be fit to lead both Ironmark and the Commonwealth. Once one candidate is left, a coronation is to take place where the current Ivory hands their crown to their successor.
+When the current Ivory steps down, they pass their crown onto their successor. Successors of the Ivory Crown are not hereditary, nor are they randomly elected. The process to becoming the [[Calderra/Ironmark/index|Commonwealth of Ironmark]]’s Ivory requires a great deal of service to the Commonwealth, be it in the form of a great technological breakthrough or harboring strong diplomatic ties with the other member states. Multiple candidates are usually selected at once, and an elimination process will begin. Once a group of potential successors are elected, they will to undergo trials and lessons to make sure they would be fit to lead both Ironmark and the Commonwealth. Once one candidate is left, a coronation is to take place where the current Ivory hands their crown to their successor.
 
 Should an event occur that causes the passing of the current Ivory, a two-week time is allotted where both the prime minister of Ironmark and the council of representatives gather to immediately run the process of selection for the Ivory’s successor. During the two-week where the Ivory is absent, the current prime minister of Ironmark is to act as a temporary leader until a new Ivory is selected.
 
@@ -29,14 +32,14 @@ For the city of Ironmark itself, they operate off of a directorial republic poli
 
 The cabinet is a group of selected individuals dedicated to the decision-making of the entire body of Ironmark city. It is chaired by the prime minister, and consists of multiple bodies that each focus on a sector of Ironmark city. They are responsible for the determination of major issues of policies, the passing of bills, and as mediators to unresolved arguments between members of the cabinet itself. Each cabinet is led by a minister, and under them a team of selected individuals in their respective fields.
 
-- [[Cabinet of Economics]]
-- [[Cabinet of Education]]
-- [[Cabinet of Security]]
-- [[Cabinet of Social Welfare]]
-- [[Cabinet of Law]]
-- [[Cabinet of Technological Development]]
-- [[Cabinet of Healthcare]]
-- [[Cabinet of Public Development]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Economics|Cabinet of Economics]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Education|Cabinet of Education]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Security|Cabinet of Security]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Social Welfare|Cabinet of Social Welfare]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Law|Cabinet of Law]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Technological Development|Cabinet of Technological Development]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Healthcare|Cabinet of Healthcare]]
+- [[Calderra/Ironmark/Cabinets/Cabinet of Public Development|Cabinet of Public Development]]
 
 ## Member States
 

@@ -1,6 +1,9 @@
 ---
 title: "Cabinet of Social Welfare"
+description: "Oversees social services, child protection services, and individual rights laws for Ironmark citizens."
+socialDescription: "Oversees social services, child protection services, and individual rights laws for Ironmark citizens."
 tags:
+  - calderra
   - ironmark
   - governance
   - cabinets

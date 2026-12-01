@@ -1,6 +1,9 @@
 ---
 title: "Cabinet of Healthcare"
+description: "Regulates hospitals and medical procedures, maintains publicly funded healthcare, and sends medical aid to member states."
+socialDescription: "Regulates hospitals and medical procedures, maintains publicly funded healthcare, and sends medical aid to member states."
 tags:
+  - calderra
   - ironmark
   - governance
   - cabinets

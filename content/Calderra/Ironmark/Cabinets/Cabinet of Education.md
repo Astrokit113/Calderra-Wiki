@@ -1,6 +1,9 @@
 ---
 title: "Cabinet of Education"
+description: "Manages Ironmark's school curriculums and the advancement of education for future generations."
+socialDescription: "Manages Ironmark's school curriculums and the advancement of education for future generations."
 tags:
+  - calderra
   - ironmark
   - governance
   - cabinets
