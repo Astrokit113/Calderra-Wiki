@@ -1,15 +1,16 @@
 ---
-title: "The Mystic Wendlands"
-description: "Nature · Song · Freedom · Kinship — Wild forests, misty valleys, and high mountain passes where free peoples live beside spirits and carry memory in song."
-socialDescription: "Nature · Song · Freedom · Kinship — Wild forests, misty valleys, and high mountain passes where free peoples live beside spirits and carry memory in song."
+title: The Mystic Wendlands
+description: Nature · Song · Freedom · Kinship — Wild forests, misty valleys, and high mountain passes where free peoples live beside spirits and carry memory in song.
+socialDescription: Nature · Song · Freedom · Kinship — Wild forests, misty valleys, and high mountain passes where free peoples live beside spirits and carry memory in song.
 aliases:
-  - "Wendlands"
-  - "Mystic Wendlands"
+  - Wendlands
+  - Mystic Wendlands
 tags:
   - calderra
   - wendlands
   - region
 draft: false
+socialImage: assets/Wendlands.png
 ---
 
 *Nature · Song · Freedom · Kinship*

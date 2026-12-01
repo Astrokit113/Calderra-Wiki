@@ -1,15 +1,16 @@
 ---
-title: "The Free City of Spolhaven"
-description: "Trade · Wealth · Ambition · Freedom — A restless coastal port at the crossroads of Calderra, famous for its sleepless harbours, sacred contracts, and masked theatres."
-socialDescription: "Trade · Wealth · Ambition · Freedom — A restless coastal port at the crossroads of Calderra, famous for its sleepless harbours, sacred contracts, and masked theatres."
+title: The Free City of Spolhaven
+description: Trade · Wealth · Ambition · Freedom — A restless coastal port at the crossroads of Calderra, famous for its sleepless harbours, sacred contracts, and masked theatres.
+socialDescription: Trade · Wealth · Ambition · Freedom — A restless coastal port at the crossroads of Calderra, famous for its sleepless harbours, sacred contracts, and masked theatres.
 aliases:
-  - "Spolhaven"
-  - "Free City of Spolhaven"
+  - Spolhaven
+  - Free City of Spolhaven
 tags:
   - calderra
   - spolhaven
   - region
 draft: false
+socialImage: assets/Spolhaven.png
 ---
 
 *Trade · Wealth · Ambition · Freedom*

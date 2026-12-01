@@ -1,14 +1,15 @@
 ---
-title: "Welcome to the World of Calderra!"
+title: Welcome to the World of Calderra!
 description: "A bright world, built on a dark past no one remembers. Explore the five regions of Calderra: Eternia, Spolhaven, the Wendlands, Ironmark, and Hollowmore."
 socialDescription: "A bright world, built on a dark past no one remembers. Explore the five regions of Calderra: Eternia, Spolhaven, the Wendlands, Ironmark, and Hollowmore."
 aliases:
-  - "Calderra"
-  - "World of Calderra"
+  - Calderra
+  - World of Calderra
 tags:
   - calderra
   - worldbuilding
 draft: false
+socialImage: assets/Calderra.png
 ---
 
 > *“A bright world, built on a dark past no one remembers.”*

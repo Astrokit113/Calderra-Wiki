@@ -1,15 +1,16 @@
 ---
-title: "The Holy Kingdom of Eternia"
-description: "Faith · Order · Ceremony · Grandeur — The oldest and most beautiful kingdom in Calderra, a city of white stone, golden domes, and timeless ceremony."
-socialDescription: "Faith · Order · Ceremony · Grandeur — The oldest and most beautiful kingdom in Calderra, a city of white stone, golden domes, and timeless ceremony."
+title: The Holy Kingdom of Eternia
+description: Faith · Order · Ceremony · Grandeur — The oldest and most beautiful kingdom in Calderra, a city of white stone, golden domes, and timeless ceremony.
+socialDescription: Faith · Order · Ceremony · Grandeur — The oldest and most beautiful kingdom in Calderra, a city of white stone, golden domes, and timeless ceremony.
 aliases:
-  - "Eternia"
-  - "Holy Kingdom of Eternia"
+  - Eternia
+  - Holy Kingdom of Eternia
 tags:
   - calderra
   - eternia
   - region
 draft: false
+socialImage: assets/Eternia.png
 ---
 
 *Faith · Order · Ceremony · Grandeur*

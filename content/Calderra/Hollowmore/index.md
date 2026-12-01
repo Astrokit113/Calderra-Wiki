@@ -1,15 +1,16 @@
 ---
-title: "Hollowmore, Land of the Void"
-description: "Mystery · Ruins · Silence · Loyalty — Quiet, fog-covered lands at the edge of the map, full of old castles, stopped clocks, and forgotten rites."
-socialDescription: "Mystery · Ruins · Silence · Loyalty — Quiet, fog-covered lands at the edge of the map, full of old castles, stopped clocks, and forgotten rites."
+title: Hollowmore, Land of the Void
+description: Mystery · Ruins · Silence · Loyalty — Quiet, fog-covered lands at the edge of the map, full of old castles, stopped clocks, and forgotten rites.
+socialDescription: Mystery · Ruins · Silence · Loyalty — Quiet, fog-covered lands at the edge of the map, full of old castles, stopped clocks, and forgotten rites.
 aliases:
-  - "Hollowmore"
-  - "Land of the Void"
+  - Hollowmore
+  - Land of the Void
 tags:
   - calderra
   - hollowmore
   - region
 draft: false
+socialImage: assets/Hollowmore.png
 ---
 
 *Mystery · Ruins · Silence · Loyalty*
