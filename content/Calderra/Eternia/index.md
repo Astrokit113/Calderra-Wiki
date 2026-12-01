@@ -10,7 +10,7 @@ tags:
   - eternia
   - region
 draft: false
-socialImage: assets/Eternia.png
+socialImage: assets/Eternia.jpg
 ---
 
 *Faith · Order · Ceremony · Grandeur*

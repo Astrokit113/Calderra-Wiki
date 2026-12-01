@@ -10,7 +10,7 @@ tags:
   - spolhaven
   - region
 draft: false
-socialImage: assets/Spolhaven.png
+socialImage: assets/Spolhaven.jpg
 ---
 
 *Trade · Wealth · Ambition · Freedom*

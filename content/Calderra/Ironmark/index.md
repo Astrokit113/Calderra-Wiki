@@ -13,7 +13,7 @@ tags:
   - worldbuilding
   - nation
 draft: false
-socialImage: assets/Ironmark.png
+socialImage: assets/Ironmark.jpg
 ---
 
 **The Commonwealth of Ironmark**, commonly referred to as Ironmark or Commonwealth, is the youngest and quickest-growing nation in all of [[index|Calderra]]. It is a nation-wide association consisting of \_\_\_ member states, all of whom are independent, responsible for their own autonomy and governmental policies, but bound together by their shared goal of technological development to benefit Calderra through their pursuit of values. Ironmark functions as an association where its member states enjoy benefits from one another through trade and inter-kingdom treaties with high regards towards the progression of society through great technological strides.

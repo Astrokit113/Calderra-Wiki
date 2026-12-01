@@ -10,7 +10,7 @@ tags:
   - hollowmore
   - region
 draft: false
-socialImage: assets/Hollowmore.png
+socialImage: assets/Hollowmore.jpg
 ---
 
 *Mystery · Ruins · Silence · Loyalty*
