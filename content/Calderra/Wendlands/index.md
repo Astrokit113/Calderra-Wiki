@@ -18,4 +18,4 @@ The Wendlands are wild forests, misty valleys and high mountain passes, home to 
 
 The Wendlands build no temples. Instead, their people know the demigods of every river and hill by name: the spirit of this grove, that stream, this old tree. They do not worship them from a distance. They live beside them, and keep their word to them.
 
-Memory here is carried in song. The old roads are hard to follow, and to travel one safely you must learn its song. That is why the Wendlands' wayfinders, the guides who walk the bad passes so caravans don't have to, are welcome everywhere. Outsiders who wander off the path without one tend to get lost.
+Memory here is carried in song. The old roads are hard to follow, and to travel one safely you must learn its song. That is why the Wendlands' wayfinders, the guides who walk the bad passes so caravans don't have to, are welcome everywhere. Outsiders who wander off the path without one tend to get lost...
